@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0713-subarray-product-less-than-k](https://github.com/CODEWITH-Manthan/LeetCode/tree/master/0713-subarray-product-less-than-k) |
 | [1260-shift-2d-grid](https://github.com/CODEWITH-Manthan/LeetCode/tree/master/1260-shift-2d-grid) |
 | [1480-running-sum-of-1d-array](https://github.com/CODEWITH-Manthan/LeetCode/tree/master/1480-running-sum-of-1d-array) |
+| [1672-richest-customer-wealth](https://github.com/CODEWITH-Manthan/LeetCode/tree/master/1672-richest-customer-wealth) |
 | [1920-build-array-from-permutation](https://github.com/CODEWITH-Manthan/LeetCode/tree/master/1920-build-array-from-permutation) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/CODEWITH-Manthan/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3925-concatenate-array-with-reverse](https://github.com/CODEWITH-Manthan/LeetCode/tree/master/3925-concatenate-array-with-reverse) |
@@ -254,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/CODEWITH-Manthan/LeetCode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1260-shift-2d-grid](https://github.com/CODEWITH-Manthan/LeetCode/tree/master/1260-shift-2d-grid) |
+| [1672-richest-customer-wealth](https://github.com/CODEWITH-Manthan/LeetCode/tree/master/1672-richest-customer-wealth) |
 ## String Matching
 |  |
 | ------- |
